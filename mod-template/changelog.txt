@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.0.1
+Date: 2026-08-27
+  Changes:
+    - Initial template: example item, recipe, technology, startup setting, control.lua scaffold.
+    - Structure follows Factorio 2.0 data lifecycle (settings / data / control stages).
+---------------------------------------------------------------------------------------------------

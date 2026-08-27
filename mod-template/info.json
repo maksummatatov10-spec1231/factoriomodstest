@@ -1,0 +1,13 @@
+{
+  "name": "mod-template",
+  "version": "0.0.1",
+  "title": "Mod Template (Factorio 2.0)",
+  "author": "your-name",
+  "contact": "you@example.com",
+  "homepage": "https://github.com/your-name/factoriomodstest",
+  "description": "Стартовый каркас мода для Factorio 2.0+. Добавляет пример предмета, рецепта и технологии. Переименуй папку и поле name под свой мод.",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0.0"
+  ]
+}

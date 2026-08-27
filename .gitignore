@@ -1,0 +1,19 @@
+# OS / редактор
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Lua lint cache
+.luacheckcache
+
+# Собранные (запакованные) моды — не коммитим zip, только исходники...
+*.zip
+# ...кроме релизных zip в папках releases модов (это артефакты модов)
+!mods/**/releases/*.zip
+
+# Локальные выводы Factorio
+script-output/
+
+# Промежуточные AI-картинки / превью (не нужны в репозитории)
+.assets/

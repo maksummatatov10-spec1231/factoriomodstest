@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-08-27
+  Changes:
+    - Added the Fish Furnace: a burner furnace crafted from 50 fish, 4x faster than a stone furnace.
+    - Added the Fish Furnace technology (unlocked with automation science pack).
+    - Custom HD sprites with a 12-frame heating/fire animation, icons and technology icon.
+---------------------------------------------------------------------------------------------------

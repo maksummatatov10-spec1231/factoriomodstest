@@ -1,0 +1,13 @@
+{
+  "name": "fish-furnace",
+  "version": "1.0.0",
+  "title": "Fish Furnace (Рыбная печка)",
+  "author": "your-name",
+  "contact": "",
+  "homepage": "",
+  "description": "Печь, сложенная из рыб. Топится любым топливом, как каменная печка, но плавит руду в 4 раза быстрее. Крафтится из 50 рыб и открывается технологией за красную науку.",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0.0"
+  ]
+}
